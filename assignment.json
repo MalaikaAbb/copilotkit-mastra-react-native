@@ -326,10 +326,10 @@
    "child": false,
    "docPath": "programmatic-control",
    "reachable": "in-content",
-   "status": "N/A",
+   "status": "✅",
    "findings": [],
    "notes": [
-    "Linked from Headless UI, Shared State and Headless Interrupts. Not in the team QA doc: status from probe."
+    "Linked from Headless UI, Shared State and Headless Interrupts. Not in the team QA doc: status from CI probe 51358599438 (pass)."
    ],
    "links": []
   },
