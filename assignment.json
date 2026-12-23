@@ -1,0 +1,365 @@
+{
+ "framework": "Mastra",
+ "ui": "react-native",
+ "repo": "copilotkit-mastra-react-native",
+ "docBase": "https://docs.copilotkit.ai/react-native/mastra/",
+ "versions": {
+  "@copilotkit/react-native": "1.90.2",
+  "@copilotkit/runtime": "1.93.1",
+  "@ag-ui/client": "1.0.7",
+  "react-native": "0.88.1",
+  "react": "19.3.0",
+  "expo": "58.0.26",
+  "@mastra/core": "1.91.0",
+  "@mastra/memory": "1.45.0",
+  "@mastra/libsql": "1.35.1",
+  "@ag-ui/mastra": "2.1.1",
+  "@ai-sdk/openai": "4.0.143",
+  "@babel/core": "7.29.13"
+ },
+ "testedContext": {
+  "os": "Ubuntu (GitHub Actions) + Android emulator x86_64",
+  "packageManager": "npm (Node 24)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Quickstart",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: works, but server.ts sets up the built-in agent; no Mastra agent is connected (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "markdown",
+   "label": "Markdown Rendering",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/markdown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": false,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "multimodal",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [
+    "Note: prose says useComponent, code uses useFrontendTool; agent instructions name render_bar_chart (#13)."
+   ],
+   "links": []
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": false,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": false,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "state-rendering",
+   "label": "State Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": false,
+   "docPath": "generative-ui/state-rendering",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: frontend renders a researcher agent's progress; the only agent shown is the notes agent, so the panel stays idle."
+   ],
+   "links": []
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "rendering-in-app",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    7
+   ],
+   "notes": [
+    "Issue: state renders, but the agent does not answer according to the state set (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "state-streaming",
+   "label": "State Streaming",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state/streaming",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: the agent reads context \"The current user's colleagues\"; the frontend sends other descriptions, so the agent never sees it."
+   ],
+   "links": []
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": []
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "notes": [
+    "Issue: no Mastra backend for the panel's interrupt-headless agent; prose describes LangGraph's on_interrupt (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    8
+   ],
+   "notes": [
+    "Issue: works with useHumanInTheLoop, but the interrupt backend is LangChain Python (team QA doc)."
+   ],
+   "links": []
+  },
+  {
+   "id": "threads-import",
+   "label": "Add to Existing Threads",
+   "kind": "guide",
+   "group": "Mastra",
+   "child": false,
+   "docPath": "threads-import",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: CLI history import with no React Native screen (verify step uses the web Threads Drawer); not in the team QA doc, owner to decide."
+   ],
+   "links": []
+  },
+  {
+   "id": "background-tasks",
+   "label": "Background Tasks",
+   "kind": "guide",
+   "group": "Mastra",
+   "child": false,
+   "docPath": "background-tasks",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    5
+   ],
+   "notes": [
+    "Issue: no React Native code; the activity renderer step has no code, so the backgrounded work never shows."
+   ],
+   "links": []
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Issue: no React Native frontend for the delegation log (web React only); supervisor agent never shown."
+   ],
+   "links": []
+  },
+  {
+   "id": "programmatic-control",
+   "label": "Programmatic Control",
+   "kind": "guide",
+   "group": "Chat",
+   "child": false,
+   "docPath": "programmatic-control",
+   "reachable": "in-content",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Linked from Headless UI, Shared State and Headless Interrupts. Not in the team QA doc: status from probe."
+   ],
+   "links": []
+  },
+  {
+   "id": "vs-code-extension",
+   "label": "VS Code Extension",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": false,
+   "docPath": "vs-code-extension",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "runtime-server-adapter",
+   "label": "Deploy to any runtime",
+   "kind": "guide",
+   "group": "Runtime",
+   "child": false,
+   "docPath": "runtime-server-adapter",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  }
+ ]
+}

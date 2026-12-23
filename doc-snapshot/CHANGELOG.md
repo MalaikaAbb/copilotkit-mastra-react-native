@@ -1,0 +1,30 @@
+## 2026-12-23
+
+- frontend-tools: NEW new (+178 / -0)
+- prebuilt-components: NEW new (+191 / -0)
+- custom-look-and-feel/headless-ui: NEW new (+197 / -0)
+- custom-look-and-feel/markdown: NEW new (+67 / -0)
+- multimodal-attachments: NEW new (+245 / -0)
+- (root): NEW new (+1398 / -0)
+- generative-ui/state-rendering: NEW new (+293 / -0)
+- generative-ui/tool-based: NEW new (+169 / -0)
+- generative-ui/tool-rendering: NEW new (+178 / -0)
+- shared-state: NEW new (+375 / -0)
+- shared-state/rendering-in-app: NEW new (+129 / -0)
+- shared-state/agent-readonly: NEW new (+148 / -0)
+- shared-state/streaming: NEW new (+246 / -0)
+- human-in-the-loop: NEW new (+327 / -0)
+- human-in-the-loop/useInterrupt: NEW new (+497 / -0)
+- human-in-the-loop/headless: NEW new (+83 / -0)
+- human-in-the-loop/governed-actions: NEW new (+249 / -0)
+- threads-import: NEW new (+165 / -0)
+- multi-agent/subagents: NEW new (+643 / -0)
+- background-tasks: NEW new (+217 / -0)
+- vs-code-extension: NEW new (+125 / -0)
+- programmatic-control: NEW new (+177 / -0)
+- runtime-server-adapter: NEW new (+1021 / -0)
+- sidebar: added /react-native/mastra, /react-native/mastra/build-with-agents, /react-native/mastra/intelligence/overview, /react-native/mastra/frontend-tools, /react-native/mastra/generative-ui, /react-native/mastra/multi-agent/subagents, /react-native/mastra/telemetry, /react-native/mastra/community-frameworks, /react-native/mastra/prebuilt-components, /react-native/mastra/custom-look-and-feel/markdown, /react-native/mastra/custom-look-and-feel/headless-ui, /react-native/mastra/multimodal-attachments, /react-native/mastra/generative-ui/tool-based, /react-native/mastra/generative-ui/tool-rendering, /react-native/mastra/generative-ui/state-rendering, /react-native/mastra/shared-state, /react-native/mastra/shared-state/rendering-in-app, /react-native/mastra/shared-state/streaming, /react-native/mastra/shared-state/agent-readonly, /react-native/mastra/human-in-the-loop, /react-native/mastra/human-in-the-loop/useInterrupt, /react-native/mastra/human-in-the-loop/headless, /react-native/mastra/human-in-the-loop/governed-actions, /react-native/mastra/threads-import, /react-native/mastra/background-tasks, /react-native/mastra/backend/copilot-runtime, /react-native/mastra/backend/runtime-endpoints, /react-native/mastra/backend/custom-agent, /react-native/mastra/backend/custom-ag-ui-agent, /react-native/mastra/backend/agent-runner, /react-native/mastra/backend/message-history, /react-native/mastra/backend/self-managed-agents, /react-native/mastra/backend/ag-ui, /react-native/mastra/runtime-server-adapter, /react-native/mastra/vs-code-extension; removed /react-native/openai-agents-python, /react-native/openai-agents-python/build-with-agents, /react-native/openai-agents-python/intelligence/overview, /react-native/openai-agents-python/frontend-tools, /react-native/openai-agents-python/generative-ui, /react-native/openai-agents-python/webmcp, /react-native/openai-agents-python/multi-agent/subagents, /react-native/openai-agents-python/telemetry, /react-native/openai-agents-python/community-frameworks, /react-native/openai-agents-python/prebuilt-components, /react-native/openai-agents-python/custom-look-and-feel/markdown, /react-native/openai-agents-python/custom-look-and-feel/headless-ui, /react-native/openai-agents-python/multimodal-attachments, /react-native/openai-agents-python/generative-ui/tool-based, /react-native/openai-agents-python/generative-ui/tool-rendering, /react-native/openai-agents-python/generative-ui/state-rendering, /react-native/openai-agents-python/shared-state, /react-native/openai-agents-python/shared-state/rendering-in-app, /react-native/openai-agents-python/shared-state/streaming, /react-native/openai-agents-python/shared-state/agent-readonly, /react-native/openai-agents-python/human-in-the-loop, /react-native/openai-agents-python/human-in-the-loop/useInterrupt, /react-native/openai-agents-python/human-in-the-loop/headless, /react-native/openai-agents-python/human-in-the-loop/governed-actions, /react-native/openai-agents-python/inspector, /react-native/openai-agents-python/vs-code-extension, /react-native/openai-agents-python/backend/copilot-runtime, /react-native/openai-agents-python/backend/runtime-endpoints, /react-native/openai-agents-python/backend/custom-agent, /react-native/openai-agents-python/backend/custom-ag-ui-agent, /react-native/openai-agents-python/backend/agent-runner, /react-native/openai-agents-python/backend/message-history, /react-native/openai-agents-python/backend/self-managed-agents, /react-native/openai-agents-python/backend/ag-ui, /react-native/openai-agents-python/runtime-server-adapter
+
+## 2026-12-23 (nav)
+
+- sidebar: baseline saved (35 pages)
