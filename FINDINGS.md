@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/mastra, found by following each page verbatim in this harness. Page statuses and the reasons for ⚠️/❌ follow the team QA doc (Guides (React Native) table, Mastra); each is checked with the CI probe on an Android emulator (`mode=probe`).
 
-Stack: `@copilotkit/react-native` ^1.90.2, `@copilotkit/runtime` 1.93.1, `@ag-ui/client` 1.0.7 (CI installs the latest), React Native 0.88.1 (React Native CLI), React 19.3.0, Expo ~58.0, `@babel/core` 7.29.13 (pinned, see #18) · `@mastra/core` 1.91.0, `@mastra/memory` 1.45.0, `@mastra/libsql` 1.35.1, `@ag-ui/mastra` 2.1.1, `@ai-sdk/openai` 4.0.143 · Node 24 · Android emulator (x86_64) · docs snapshot 2026-12-23.
+Stack: `@copilotkit/react-native` ^1.93.2, `@copilotkit/runtime` 1.93.2, `@ag-ui/client` 1.0.8 (CI installs the latest), React Native 0.88.1 (React Native CLI), React 19.3.0, Expo ~58.0, `@babel/core` 7.29.13 (pinned, see #18) · `@mastra/core` 1.91.0, `@mastra/memory` 1.45.0, `@mastra/libsql` 1.35.1, `@ag-ui/mastra` 2.1.1, `@ai-sdk/openai` 4.0.143 · Node 24 · Android emulator (x86_64) · docs snapshot 2026-12-23.
 
 ## Dev blockers
 

@@ -4,9 +4,9 @@
  "repo": "copilotkit-mastra-react-native",
  "docBase": "https://docs.copilotkit.ai/react-native/mastra/",
  "versions": {
-  "@copilotkit/react-native": "1.90.2",
-  "@copilotkit/runtime": "1.93.1",
-  "@ag-ui/client": "1.0.7",
+  "@copilotkit/react-native": "1.93.2",
+  "@copilotkit/runtime": "1.93.2",
+  "@ag-ui/client": "1.0.8",
   "react-native": "0.88.1",
   "react": "19.3.0",
   "expo": "58.0.26",
