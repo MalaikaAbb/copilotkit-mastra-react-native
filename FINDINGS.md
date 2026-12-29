@@ -57,6 +57,7 @@ Stack: `@copilotkit/react-native` ^1.93.2, `@copilotkit/runtime` 1.93.2, `@ag-ui
 - **#16** Pausing the Agent for Input: the React Native `MeetingChat` reads the payload from `interrupt.metadata`, but the page says Mastra puts it in `interrupt.metadata.mastra.suspendPayload`, so the card shows "a call" instead of the topic. The page's `suspendPayload` example is web React (`<div>`, `<button>`).
 - **#17** Programmatic Control: the `useHeadlessInterrupt` section handles LangGraph's `on_interrupt` custom event ("Resolving a LangGraph interrupt from a button"); no Mastra agent is shown on the page.
 - **#18** A fresh install resolves `@babel/core` 7.29.16, which crashes replies rendered with `@copilotkit/react-native/components` (`[Worklets] Tried to synchronously call a Remote Function`); pinned to 7.29.13 in the harness (carried over from the reference harness).
+- **#19** Pausing the Agent for Input, Shared State, State Streaming: some runs fail with Mastra's `A message cannot change thread or resource ownership` (`BRANCH_MUTATION_CONFLICT`, `@mastra/memory` 1.45.0); on Pausing the Agent for Input the time picker then never shows (`Failed to save the suspended tool call to memory before suspending`; 2 of 7 probe tries, 2026-12-28 and 2026-12-29). Intermittent, cause not confirmed.
 
 ## Build-only
 
